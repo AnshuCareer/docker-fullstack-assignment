@@ -1,0 +1,1 @@
+# Docker Fullstack App\n\nRun using:\n``docker-compose up --build``\n
